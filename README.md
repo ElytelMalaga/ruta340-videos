@@ -1,1 +1,2 @@
-Vídeos cifrados de Autocaravanas Ruta 340. No se pueden ver sin la clave, que solo tienen los clientes.
+Vídeos de Autocaravanas Ruta 340: cómo funciona una autocaravana Roller Team Kronos 284 TL.
+Se ven en https://alquiler-autocaravana.com/como-funciona.html
